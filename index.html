@@ -1,0 +1,148 @@
+<!DOCTYPE html>  <!-- html moderno -->
+<html lang="pt-BR">  <!-- idioma da pág -->
+<head>
+    <meta charset="UTF-8">  <!-- caractere especiais -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Adaptado para outras telas -->
+    <title>Portfólio Pessoal</title>  <!-- Título -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO FIXO -->
+    <header class="navbar">
+        <div class="logo">Meu Portfólio</div>  <!-- Div é tipo uma caixa de agrupamento -->
+        <nav>  <!-- navegação -->
+            <ul class="nav-links">  <!-- lista com bolinhas -->
+                <li><a href="#sobre">Sobre mim</a></li>  <!-- itens da lista-->
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <!-- Botão JavaScript para alternar o tema -->
+        <button id="theme-toggle" class="btn-theme">Alternar Tema</button>
+    </header>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="section-content">
+        <div class="container">
+            <h1>Sobre Mim</h1>  <!-- título principal -->
+            <p> <!-- parágrafo -->
+             Olá! Me chamo Luine, tenho 19 anos e atualmente estou cursando Análise e Desenvolvimento de Sistemas na Uninter. Busco evoluir constantemente na área de tecnologia e construir uma base sólida para a minha carreira.
+            </p>
+
+            <p>
+             No momento, meu foco principal é aprofundar meus conhecimentos nas linguagens Java e JavaScript. Tenho como meta transformar todo o aprendizado teórico em prática através do desenvolvimento de projetos pessoais e funcionais.
+            </p>
+
+            <p>
+             Fora do mundo da programação, uma das minhas maiores descobertas recentes é o gosto pela literatura: costumo passar meu tempo livre lendo livros e escrevendo minhas próprias histórias. Também pratico academia e adoro estudar francês por hobby, embora reconheça a extrema importância do inglês no mercado de tecnologia.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+   
+    <section id="formacao" class="section-content">
+        <div class="container">
+            <h1>Formação Acadêmica</h1>
+            
+            <!-- Bloco da Faculdade -->
+            <div class="card">
+                <h3>🎓 Ensino Superior</h3>
+                <p><strong>Graduação em Análise e Desenvolvimento de Sistemas</strong></p>
+                <p>Centro Universitário Internacional (Uninter) — Em andamento</p>
+            </div>
+            
+            <!-- Bloco de Idiomas -->
+            <div class="card">
+                <h3>🗣️ Idiomas</h3>
+                <ul class="formacao-lista">
+                    <li><strong>Português:</strong> Nativo</li>
+                    <li><strong>Inglês:</strong> Básico / Intermediário (Curso NEW BEST em andamento pela Uninter)</li>
+                    <li><strong>Francês:</strong> Iniciante (Estudo autônomo por hobby)</li>
+                </ul>
+            </div>
+            
+            <!-- Bloco de Cursos Complementares -->
+            <div class="card">
+                <h3>📜 Cursos Extras e Capacitações</h3>
+                <ul class="formacao-lista">
+                    <li>
+                        <strong>Capacitação em Pacote Office da Microsoft</strong> 
+                        <br><small>Microlins — Concluído</small>
+                    </li>
+                    <li>
+                        <strong>Gestão e Liderança</strong> 
+                        <br><small>WR Educacional — Concluído</small>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+      
+    <section id="portfolio" class="section-content">
+        <div class="container">
+            <h1>Meu Portfólio</h1>
+            <p class="portfolio-intro">Confira abaixo o principal projeto de desenvolvimento que venho construindo para aplicar meus conhecimentos práticos:</p>
+            
+            <div class="portfolio-single">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>🚀 [Organizador de Estudos]</h3>
+                        <span class="project-tech">Python</span>
+                    </div>
+                    <p class="project-description">
+                        Desenvolvimento de uma aplicação focada em organizar resumos de estudos, permitindo funções básicas como adicionar, salvar, editar e excluir.
+                    </p>
+                    <div class="project-links">
+                        
+                       <a href="https://github.com/Goulash-Destiny/Estudojava" target="_blank" class="btn-project">Visualizar Repositório ↗</a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- SEÇÃO 4: CONTATO -->
+    <section id="contato" class="section-content">
+        <div class="container">
+            <h1>Contato</h1>
+            <!-- Formulário com ID para manipulação via JS -->
+            <form id="form-contato" class="form-style">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="text" id="email" placeholder="usuario@dominio.com">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" rows="5" placeholder="Sua mensagem aqui..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+            <!-- Elemento visual oculto para sucesso -->
+            <div id="mensagem-sucesso" class="alert-success" style="display: none;">
+                Mensagem enviada com sucesso!
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Luine</p>
+    </footer>
+
+    <!-- SCRIPT JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
