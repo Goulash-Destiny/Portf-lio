@@ -1,20 +1,20 @@
-// Aguarda o carregamento completo do DOM para evitar erros de execução
+// Aguarda o carregamento completo 
 document.addEventListener("DOMContentLoaded", function() {
 
-    // --- FUNCIONALIDADE 1: ALTERNAR TEMA (CLARO/ESCURO) ---
+    // ---ALTERNAR TEMA (CLARO/ESCURO) ---
     const themeToggleBtn = document.getElementById("theme-toggle");
     
     themeToggleBtn.addEventListener("click", function() {
-        // Alterna a classe 'dark-mode' no elemento body
+        // Alterna a classe 'dark-mode' 
         document.body.classList.toggle("dark-mode");
     });
 
-    // --- FUNCIONALIDADE 2: VALIDAÇÃO DO FORMULÁRIO ---
+    // --- VALIDAÇÃO DO FORMULÁRIO ---
     const form = document.getElementById("form-contato");
     const mensagemSucesso = document.getElementById("mensagem-sucesso");
 
     form.addEventListener("submit", function(event) {
-        // Impede rigorosamente o recarregamento da página e abertura de novas abas
+        // Impedeo recarregamento da página e abertura de novas abas
         event.preventDefault();
         event.stopPropagation();
 
@@ -46,4 +46,4 @@ document.addEventListener("DOMContentLoaded", function() {
         }, 4000);
     });
 
-}); // <--- ESTE FECHAMENTO ESTAVA FALTANDO NO SEU CÓDIGO!
+}); 

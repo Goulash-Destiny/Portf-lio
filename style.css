@@ -1,32 +1,32 @@
-/* Definição das variáveis de cores - TEMA CLARO */
+
 :root {
     --bg-color: #f8f9fa;
     --text-color: #212529;
     --nav-bg: rgba(255, 255, 255, 0.95);
     --card-bg: #ffffff;
-    --primary-color: #4f46e5; /* Roxo moderno (Indigo) */
+    --primary-color: #4f46e5; /* Roxo */
     --primary-hover: #4338ca;
     --footer-bg: #111827;
     --footer-text: #f9fafb;
     --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
 
-/* Definição das variáveis de cores - TEMA ESCURO */
+/* TEMA ESCURO */
 body.dark-mode {
-    --bg-color: #0f172a; /* Azul escuro elegante */
+    --bg-color: #0f172a; /* Azul */
     --text-color: #f1f5f9;
     --nav-bg: rgba(15, 23, 42, 0.95);
     --card-bg: #1e293b;
-    --primary-color: #6366f1; /* Roxo vibrante */
+    --primary-color: #6366f1;
     --primary-hover: #818cf8;
     --footer-bg: #020617;
     --footer-text: #f8fafc;
     --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
 }
 
-/* Reset Geral e Suavização de Rolagem */
+
 html {
-    scroll-behavior: smooth; /* Faz a página rolar suavemente ao clicar no menu */
+    scroll-behavior: smooth; /* Faz a página rolar ao clicar no menu */
 }
 
 * {
@@ -43,7 +43,7 @@ body {
     line-height: 1.7;
 }
 
-/* Menu de Navegação Fixo Premium */
+/* Menu de Navegaçao*/
 .navbar {
     position: fixed;
     top: 0;
@@ -82,7 +82,7 @@ body {
     transition: color 0.2s;
 }
 
-/* Linha decorativa que surge ao passar o mouse no menu */
+
 .nav-links a::after {
     content: '';
     position: absolute;
@@ -105,7 +105,7 @@ body {
     color: var(--primary-color);
 }
 
-/* Seções de Conteúdo Centralizadas e Espaçadas */
+
 .section-content {
     padding: 120px 24px 100px 24px;
     min-height: 100vh;
@@ -128,7 +128,7 @@ h1 {
     position: relative;
 }
 
-/* Layout Sobre Mim com as Tags */
+/* Layout Sobre Mim*/
 .tags-container {
     display: flex;
     flex-wrap: wrap;
@@ -158,7 +158,7 @@ body.dark-mode .tag-item {
     box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
 }
 
-/* Cards Modernos (Formação e Portfólio) */
+/* Cards(Formação e Portfólio) */
 .card {
     background-color: var(--card-bg);
     padding: 30px;
@@ -169,7 +169,7 @@ body.dark-mode .tag-item {
 }
 
 .card:hover {
-    transform: translateY(-4px); /* Card levanta de leve ao passar o mouse */
+    transform: translateY(-4px); 
 }
 
 .card h3 {
@@ -212,7 +212,7 @@ body.dark-mode .tag-item {
     opacity: 0.7;
 }
 
-/* Card Premium do Projeto Único */
+
 .project-card {
     background-color: var(--card-bg);
     padding: 35px;
@@ -240,7 +240,7 @@ body.dark-mode .tag-item {
     font-weight: 700;
 }
 
-/* Formulário de Contato Estilizado */
+
 .form-style {
     display: flex;
     flex-direction: column;
@@ -277,7 +277,7 @@ input:focus, textarea:focus {
     background-color: var(--bg-color);
 }
 
-/* Botões Interativos Avançados */
+/* Botões Interativos */
 .btn-theme {
     padding: 10px 20px;
     border: none;
@@ -327,7 +327,7 @@ input:focus, textarea:focus {
     margin-top: 20px;
 }
 
-/* Alerta de Sucesso Bonito */
+/* Alerta*/
 .alert-success {
     margin-top: 20px;
     padding: 16px;
@@ -339,7 +339,7 @@ input:focus, textarea:focus {
     box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
 }
 
-/* Rodapé Limpo */
+/* Rodapé*/
 footer {
     background-color: var(--footer-bg);
     color: var(--footer-text);
@@ -350,7 +350,7 @@ footer {
     opacity: 0.9;
 }
 
-/* Responsividade Avançada */
+
 @media (max-width: 768px) {
     .navbar { padding: 15px 5%; }
     .nav-links { display: none; } /* Oculta o menu no mobile para simplificar o código puro */

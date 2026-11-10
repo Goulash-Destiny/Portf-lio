@@ -43,19 +43,18 @@
     </section>
 
     <!-- FORMAÇÃO -->
-   
     <section id="formacao" class="section-content">
         <div class="container">
             <h1>Formação Acadêmica</h1>
             
-            <!-- Bloco da Faculdade -->
+            <!-- Faculdade -->
             <div class="card">
                 <h3>🎓 Ensino Superior</h3>
                 <p><strong>Graduação em Análise e Desenvolvimento de Sistemas</strong></p>
                 <p>Centro Universitário Internacional (Uninter) — Em andamento</p>
             </div>
             
-            <!-- Bloco de Idiomas -->
+            <!-- Idiomas -->
             <div class="card">
                 <h3>🗣️ Idiomas</h3>
                 <ul class="formacao-lista">
@@ -65,7 +64,7 @@
                 </ul>
             </div>
             
-            <!-- Bloco de Cursos Complementares -->
+            <!--Complementares -->
             <div class="card">
                 <h3>📜 Cursos Extras e Capacitações</h3>
                 <ul class="formacao-lista">
@@ -83,38 +82,47 @@
     </section>
 
     <!-- PORTFÓLIO -->
-      
     <section id="portfolio" class="section-content">
         <div class="container">
             <h1>Meu Portfólio</h1>
-            <p class="portfolio-intro">Confira abaixo o principal projeto de desenvolvimento que venho construindo para aplicar meus conhecimentos práticos:</p>
+            <p class="portfolio-intro">Confira abaixo os projetos de desenvolvimento que venho construindo para aplicar meus conhecimentos práticos:</p>
             
-            <div class="portfolio-single">
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🚀 [Organizador de Estudos]</h3>
-                        <span class="project-tech">Python</span>
-                    </div>
-                    <p class="project-description">
-                        Desenvolvimento de uma aplicação focada em organizar resumos de estudos, permitindo funções básicas como adicionar, salvar, editar e excluir.
-                    </p>
-                    <div class="project-links">
-                        
-                       <a href="https://github.com/Goulash-Destiny/Estudojava" target="_blank" class="btn-project">Visualizar Repositório ↗</a>
-
-                    </div>
+            <!-- CARD 1: Organizador de Estudos -->
+            <div class="project-card" style="margin-bottom: 25px;">
+                <div class="project-header">
+                    <h3>🚀 [Organizador de Estudos]</h3>
+                    <span class="project-tech">Python</span>
+                </div>
+                <p class="project-description">
+                    Desenvolvimento de uma aplicação focada em organizar resumos de estudos, permitindo funções básicas como adicionar, salvar, editar e excluir.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Goulash-Destiny/Estudojava" target="_blank" class="btn-project">Visualizar Repositório ↗</a>
                 </div>
             </div>
+
+            <!-- CARD 2: DecodePersona -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>🚀 [DecodePersona]</h3>
+                    <span class="project-tech">JavaScript / HTML / CSS</span>
+                </div>
+                <p class="project-description">
+                    Desenvolvimento de uma aplicação interativa focada no cadastro, mapeamento e organização visual de círculos sociais e perfis. O sistema utiliza manipulação do DOM para renderização e remoção dinâmica de informações em memória através do método .filter(), além de aplicar transferência e persistência de dados estruturados locais via localStorage.
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/Goulash-Destiny/DecodePersona" target="_blank" class="btn-project">Visualizar Repositório ↗</a>
+                </div>
+            </div>
+
         </div>
     </section>
 
-    </section>
-
-    <!-- SEÇÃO 4: CONTATO -->
+    <!-- CONTATO -->
     <section id="contato" class="section-content">
         <div class="container">
             <h1>Contato</h1>
-            <!-- Formulário com ID para manipulação via JS -->
+            <!-- Formulário com Id -->
             <form id="form-contato" class="form-style">
                 <div class="form-group">
                     <label for="nome">Nome:</label>
@@ -142,7 +150,7 @@
         <p>&copy; 2026 - Desenvolvido por Luine</p>
     </footer>
 
-    <!-- SCRIPT JAVASCRIPT -->
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 </body>
 </html>
